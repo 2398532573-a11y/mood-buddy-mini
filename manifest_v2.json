@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "979820261232",
+    "restype": "watchface",
+    "name": "小团子极简版",
+    "description": "小团子极简版 Mood Buddy Mini 是「心情小团子」系列的免费极简款。一只暖黄色的小团子住在表盘中央，星星点缀，「今天也要开心」——没有复杂数据，只有最常用的信息，清清爽爽。\n\n功能一览：\n- 开心小团子主视觉，暖黄渐变底 + 星星点缀\n- 大数字时间，一眼看清\n- 日期与星期、电量显示\n- 极简黑底 AOD 息屏显示，省电不刺眼\n- 纯静态组件，无脚本、无动画，不额外耗电\n\n同系列另有完整版「心情小团子」：表情和配色会随你的压力值自动切换五种心情，还带步数、心率、压力一屏显示。完整版不在 AstroBox 内出售，如感兴趣可在爱发电购买（6 元，付款后下载表盘文件自行本地安装），链接见下方外链。本免费版功能完整、独立可用，不购买完整版也不影响使用。\n\n使用须知：\n- 本表盘为固定开心表情，不随压力切换（切换功能在完整版）。\n- 表盘包不改固件；如显示异常，长按表盘可切回系统表盘并删除本表盘。",
+    "preview": [
+      "preview_main.png",
+      "preview_alt.png",
+      "preview_aod.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "8XRQ3VKanhUEcnrf",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "icon": "",
+      "title": "完整版（爱发电）",
+      "url": "https://ifdian.net/item/990eb782050711f2bce352540083324c"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "MoodBuddyMini-free.face",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "MoodBuddyMini-free.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
